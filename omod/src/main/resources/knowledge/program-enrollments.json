@@ -1,0 +1,130 @@
+[
+  {
+    "program": "HIV",
+    "aliases": ["hiv", "ccc", "art", "hiv program", "hiv care"],
+    "enrollmentForm": "HIV Enrollment",
+    "initialForms": ["HIV Initial Form"],
+    "followUpForms": ["HIV Green Card", "ART Preparation", "Enhanced Adherence Screening"],
+    "discontinuationForms": ["HIV Discontinuation"],
+    "notes": ["After enrollment, use the HIV tab in Care Panel to review enrollment history, regimen status, CD4, and viral load context."]
+  },
+  {
+    "program": "NCD",
+    "aliases": ["ncd", "non communicable", "diabetes", "hypertension"],
+    "enrollmentForm": "NCD Enrollment Form",
+    "initialForms": ["NCD Initial Form"],
+    "followUpForms": ["NCD Follow Up"],
+    "discontinuationForms": ["NCD Discontinuation"]
+  },
+  {
+    "program": "KVP",
+    "aliases": ["kvp", "key population", "kp"],
+    "enrollmentForm": "KVP Clinical Enrollment",
+    "initialForms": ["KVP Initial Form", "KVP Contact Form"],
+    "followUpForms": ["KVP Clinical Encounter form", "KVP Diagnosis", "KVP HIV Treatment Verification"],
+    "discontinuationForms": ["KVP Client Discontinuation"]
+  },
+  {
+    "program": "Antenatal Care",
+    "aliases": ["antenatal", "anc", "mch mother", "pregnancy"],
+    "enrollmentForm": "Antenatal Care (ANC) Enrollment Form",
+    "followUpForms": ["ANC Follow Up form", "MCH Antenatal Visit"],
+    "discontinuationForms": ["Antenatal Care (ANC) Discontinuation"]
+  },
+  {
+    "program": "Postnatal Care",
+    "aliases": ["postnatal", "pnc"],
+    "enrollmentForm": "Postnatal Care (PNC) Enrollment Form",
+    "followUpForms": ["MCH Postnatal Visit"],
+    "discontinuationForms": ["Postnatal Care (PNC) Discontinuation"]
+  },
+  {
+    "program": "Child Welfare / CWC",
+    "aliases": ["child welfare", "cwc", "mch child", "hei"],
+    "enrollmentForm": "CWC Enrolment Form",
+    "initialForms": ["Initial Child Welfare Clinic Form"],
+    "followUpForms": ["Child Welfare Clinic Follow Up Form"],
+    "discontinuationForms": ["Child Welfare Services Discontinuation"]
+  },
+  {
+    "program": "Community Pharmacy",
+    "aliases": ["cpm", "community pharmacy"],
+    "enrollmentForm": "CPM Enrollment Form",
+    "initialForms": ["CPM Initial Form"],
+    "discontinuationForms": ["CPM Discontinuation Form"]
+  },
+  {
+    "program": "TB",
+    "aliases": ["tb", "tuberculosis"],
+    "enrollmentForm": "TB Enrollment",
+    "initialForms": ["TB Initial"],
+    "followUpForms": ["TB FollowUp", "TB Screening"],
+    "discontinuationForms": ["TB Discontinuation"]
+  },
+  {
+    "program": "MAT",
+    "aliases": ["mat", "methadone", "opioid", "medically assisted therapy"],
+    "enrollmentForm": "MAT Initial Registration Form",
+    "initialForms": ["MAT Clinical Eligibility Assessment & Referral Form"],
+    "followUpForms": [
+      "MAT Clinical Encounter Form",
+      "MAT Patient Treatment Form",
+      "MAT Psychiatric Intake and Follow up Form",
+      "MAT Psychosocial Follow Up Form",
+      "MAT Transit/Referral Form"
+    ],
+    "discontinuationForms": ["MAT Discontinuation Form", "MAT Cessation Form"]
+  },
+  {
+    "program": "Pre-Conception Care",
+    "aliases": ["pre conception", "pre-conception", "pcc"],
+    "enrollmentForm": "Pre-Conception Care Enrollment Form",
+    "followUpForms": ["Pre-Conception Care Form"],
+    "discontinuationForms": ["Pre-Conception Care Discontinuation"]
+  },
+  {
+    "program": "TPT",
+    "aliases": ["tpt", "ipt", "tb preventive", "preventive therapy"],
+    "enrollmentForm": "TPT Initiation",
+    "initialForms": ["TPT Initial"],
+    "followUpForms": ["TPT FollowUp"],
+    "discontinuationForms": ["TPT Outcome"]
+  },
+  {
+    "program": "Nutrition",
+    "aliases": ["nutrition", "nutritional"],
+    "enrollmentForm": "Nutrition Enrollment Form",
+    "followUpForms": ["Nutrition Form"],
+    "discontinuationForms": ["Nutrition Services Discontinuation"]
+  },
+  {
+    "program": "Family Planning",
+    "aliases": ["family planning", "fp"],
+    "enrollmentForm": "Family Planning Enrollment Form",
+    "followUpForms": ["Family Planning"],
+    "discontinuationForms": ["Family Planning Discontinuation"]
+  },
+  {
+    "program": "Violence screening",
+    "aliases": ["violence", "gbv", "gender based violence"],
+    "enrollmentForm": "Violence Enrollment Form",
+    "initialForms": ["Violence Initial Form"],
+    "followUpForms": ["PEP FOLLOWUP Form"],
+    "discontinuationForms": ["Violence Discontinuation Form"]
+  },
+  {
+    "program": "PrEP",
+    "aliases": ["prep", "pre exposure prophylaxis"],
+    "enrollmentForm": "PrEP Enrollment",
+    "followUpForms": ["PrEP Clinical Form"],
+    "discontinuationForms": ["PrEP Client Discontinuation"]
+  },
+  {
+    "program": "VMMC",
+    "aliases": ["vmmc", "circumcision"],
+    "enrollmentForm": "VMMC Enrollment Form",
+    "initialForms": ["VMMC Initial Form"],
+    "followUpForms": ["VMMC Client Follow-Up Form"],
+    "discontinuationForms": ["VMMC Discontinuation Form"]
+  }
+]

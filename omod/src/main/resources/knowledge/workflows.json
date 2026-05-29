@@ -1,0 +1,146 @@
+[
+  {
+    "id": "program-enrollment",
+    "title": "Enroll a patient to a care program",
+    "category": "Program enrollment",
+    "triggers": ["program enrollment", "program enrolment", "enroll patient", "enrol patient", "care panel enrollment", "care panel"],
+    "answer": "Program enrollment is done from the patient chart Care Panel. Enroll only when the program status is Eligible, then complete the program-specific enrollment or initial form.",
+    "steps": [
+      "Open the patient chart and confirm the correct patient.",
+      "Open Care Panel from the patient summary area.",
+      "Select Program enrollment.",
+      "Find the target program and confirm the status is Eligible.",
+      "Click Enroll for that program.",
+      "Complete enrollment date, location, and required program fields.",
+      "Save and confirm the status changes to Enrolled.",
+      "Open the program tab and complete the enrollment, initial, or service form required by that program."
+    ],
+    "suggestions": ["Which form do I fill for HIV enrollment?", "How do I check enrollment history?", "Which programs can be enrolled?"],
+    "sources": ["Care Panel Program enrollment", "Configured form definitions"]
+  },
+  {
+    "id": "clinical-encounter",
+    "title": "Complete a clinical encounter",
+    "category": "Consultation",
+    "triggers": ["clinical encounter", "consultation", "doctor note", "diagnosis", "complaint", "progress note"],
+    "answer": "Open the correct clinical form from the patient chart, complete assessment and plan, then save the encounter.",
+    "steps": [
+      "Open the patient chart from the consultation queue.",
+      "Confirm patient identity, active visit, and recent triage.",
+      "Open the correct clinical form for the service.",
+      "Record complaints, history, examination, diagnoses, and plan.",
+      "Place lab, imaging, procedure, or medication orders when needed.",
+      "Save and confirm the encounter appears in visit history."
+    ],
+    "suggestions": ["How do I order labs from consultation?", "How do I view the last triage?"],
+    "sources": ["Built-in TaifaCare workflow knowledge", "OpenMRS form entry"]
+  },
+  {
+    "id": "lab-workflow",
+    "title": "Laboratory workflow",
+    "category": "Laboratory",
+    "triggers": ["lab", "laboratory", "test", "order lab", "lab result", "cd4", "viral load"],
+    "answer": "Use lab workflow to order tests, process specimens, enter results, and review completed results from the patient chart.",
+    "steps": [
+      "Open the patient chart and confirm the active visit.",
+      "Open Lab Orders or the laboratory workflow.",
+      "Select the required test or panel.",
+      "Save the order and confirm it is visible in lab requests.",
+      "Enter or approve results against the correct request.",
+      "Confirm results are visible in the patient chart."
+    ],
+    "suggestions": ["How do I view patient lab results?", "How do I enter a lab result?"],
+    "sources": ["Built-in TaifaCare workflow knowledge", "OpenMRS lab orders"]
+  },
+  {
+    "id": "pharmacy-dispensing",
+    "title": "Dispense medication",
+    "category": "Pharmacy",
+    "triggers": ["dispense", "dispensing", "pharmacy", "drug", "medication", "prescription"],
+    "answer": "Dispensing starts from a prescription or pharmacy queue. Review drug, dose, quantity, and stock before completing dispensing.",
+    "steps": [
+      "Open the pharmacy or dispensing dashboard.",
+      "Search for the patient or select the prescription from the queue.",
+      "Review medication name, dose, frequency, route, duration, and prescriber.",
+      "Enter dispense quantity and batch or stock details where required.",
+      "Save and confirm medication history updates in the chart."
+    ],
+    "suggestions": ["What was the last dispensed drug?", "How do I view medication history?"],
+    "sources": ["Built-in TaifaCare workflow knowledge", "OpenMRS dispensing workflow"]
+  },
+  {
+    "id": "registration",
+    "title": "Register a patient",
+    "category": "Registration",
+    "triggers": ["register", "registration", "new patient", "demographics", "national id", "sha", "client registry"],
+    "answer": "Registration verifies identity, avoids duplicates, captures demographics and identifiers, then opens the new patient chart.",
+    "steps": [
+      "Open Registration from the home dashboard.",
+      "Search first to avoid duplicate records.",
+      "Capture identifiers, demographics, contact details, address, and next of kin.",
+      "Complete registry or SHA verification where enabled.",
+      "Save and confirm the patient chart opens with expected identifiers."
+    ],
+    "suggestions": ["How do I start a visit after registration?", "How do I handle emergency registration?"],
+    "sources": ["Built-in TaifaCare workflow knowledge", "OpenMRS registration workflow"]
+  },
+  {
+    "id": "queue-patient",
+    "title": "Queue or move a patient",
+    "category": "Service queues",
+    "triggers": ["queue", "service queue", "assign", "next queue", "call patient", "triage queue"],
+    "answer": "Queueing places the patient in the correct service point and keeps the facility service flow visible.",
+    "steps": [
+      "Open the patient chart or service queue dashboard.",
+      "Confirm the patient and active visit.",
+      "Choose the target service queue, room, priority, and status where required.",
+      "Save the queue entry.",
+      "Move the patient to the next queue when the current service is complete."
+    ],
+    "suggestions": ["How do I call a patient from queue?", "How do I move a patient to the next queue?"],
+    "sources": ["Built-in TaifaCare workflow knowledge", "OpenMRS service queues"]
+  },
+  {
+    "id": "reports",
+    "title": "Open and request reports",
+    "category": "Reports",
+    "triggers": ["report", "reports", "ehr report", "hiv report", "moh 731", "moh 705", "linelist", "active on art", "viral load report", "cd4 report"],
+    "answer": "Reports are opened from the 3x3 KenyaEMR Modules launcher in the top bar, not from the left navigation. Choose the Reports tile, select the report tab and report name, enter the required date range, then request or generate the report.",
+    "steps": [
+      "Open the 3x3 KenyaEMR Modules launcher from the top-right app bar.",
+      "Click the Reports tile.",
+      "Select the relevant tab such as Common, EHR Reports, HIV, TB, TPT, MCH - Mother Services, OTZ, OVC, Child Welfare Clinic, KVP, PrEP, or VMMC.",
+      "Choose the required report, for example Active on ART Patients Linelist, MOH 731, HTS Register, or Viral Load and CD4 Lab requests pending Results.",
+      "Enter the required start date and end date or other report parameters.",
+      "Click Request or Generate.",
+      "Check the Queue and Finished sections, then open or download the completed report when available."
+    ],
+    "sections": [
+      {
+        "title": "Important navigation note",
+        "items": [
+          "Do not direct users to the left navigation for Reports in this workflow.",
+          "Use the 3x3 KenyaEMR Modules launcher, then Reports."
+        ]
+      },
+      {
+        "title": "Common report areas",
+        "items": [
+          "Common",
+          "Cohort Analysis",
+          "EHR Reports",
+          "HIV",
+          "TB",
+          "TPT",
+          "MCH - Mother Services",
+          "Child Welfare Clinic",
+          "KVP",
+          "PrEP",
+          "VMMC"
+        ]
+      }
+    ],
+    "suggestions": ["How do I run Active on ART Patients Linelist?", "How do I request MOH 731?", "Where do I find HIV reports?"],
+    "sources": ["KenyaEMR Modules launcher", "TaifaCare workflow knowledge"]
+  }
+]

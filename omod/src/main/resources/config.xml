@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module configVersion="1.2">
+    <id>${project.parent.artifactId}</id>
+    <name>${project.parent.name}</name>
+    <version>${project.parent.version}</version>
+    <package>${project.parent.groupId}.${project.parent.artifactId}</package>
+    <author>Palladium Kenya</author>
+    <description>${project.parent.description}</description>
+    <require_version>${openMRSVersion}</require_version>
+
+    <activator>org.openmrs.module.kenyaemrai.KenyaEmrAiActivator</activator>
+
+    <require_modules>
+        <require_module version="${webservicesRestVersion}">org.openmrs.module.webservices.rest</require_module>
+    </require_modules>
+
+    <globalProperty>
+        <property>kenyaemrai.allowWriteActions</property>
+        <defaultValue>false</defaultValue>
+        <description>Controls whether the AI assistant module may execute write actions. Keep false until write workflows are explicitly approved.</description>
+    </globalProperty>
+</module>

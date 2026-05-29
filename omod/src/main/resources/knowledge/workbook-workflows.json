@@ -1,0 +1,946 @@
+[
+  {
+    "id": "workbook-registration",
+    "title": "Registration workflow coverage",
+    "category": "Registration",
+    "triggers": [
+      "registration",
+      "navigation",
+      "identification",
+      "validation",
+      "client registry",
+      "otp verification",
+      "sha eligibility",
+      "dependents"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Registration.",
+    "steps": [
+      "Open or navigate to the Registration workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Navigation",
+          "Identification",
+          "Validation",
+          "Client Registry",
+          "OTP Verification",
+          "SHA Eligibility",
+          "Dependents"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Navigate to Registration Page: Log into TaifaCare.; Click on \"Registration\" in the sidebar.. Expected: Registration page loads successfully with client registry verification section visible",
+          "Select National ID as Identification Type: Click on the Identification Type dropdown.; Select \"National ID\".. Expected: \"National ID\" selected successfully in the field",
+          "Enter Valid National ID Number: Enter a valid 8-digit National ID number.. Expected: Valid ID accepted and no validation errors shown",
+          "Validate Invalid National ID Format: Enter an invalid or short ID (e.g., \"123\").; Click Search.. Expected: System displays validation error: \"Invalid ID format.\"",
+          "Search Patient by National ID: Click \"Search for Patient(s)\".; Wait for response from HIE.. Expected: System retrieves patient details from HIE if match found",
+          "Display Patient Found in Client Registry: View the returned patient results.; Confirm identifiers and coverage tags displayed.. Expected: Patient details displayed correctly with eligibility badges (PHC, SHIF, ECHIF)",
+          "Send OTP for Patient Verification: Click \"Send OTP\".; Confirm message prompt showing phone number.. Expected: OTP sent successfully; countdown timer begins",
+          "Enter Correct OTP Code: Enter valid OTP code within timer.; Click \"Verify\".. Expected: System accepts OTP and confirms verification success",
+          "Handle Incorrect OTP Code: Enter incorrect OTP code.; Click \"Verify\".. Expected: System displays error \"Invalid OTP, please try again.\"",
+          "Resend Expired OTP: Wait for OTP to expire.; Click \"Resend OTP\".. Expected: New OTP generated and sent successfully",
+          "Display SHA Eligibility: Search patient.; Check SHA coverage section.. Expected: Correct eligibility tags displayed as per HIE data",
+          "View and Register Patient Dependent: Click \"Show Dependents\".; Send OTP to dependent.; Enter OTP and verify.. Expected: Dependent status updates to \"Checked In\" after OTP validation"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Registration?",
+      "What should I verify in Registration?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-triage",
+    "title": "Triage workflow coverage",
+    "category": "Triage",
+    "triggers": [
+      "triage",
+      "functional",
+      "data entry",
+      "ui/layout",
+      "vitals"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Triage.",
+    "steps": [
+      "Open or navigate to the Triage workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Functional",
+          "Data Entry",
+          "UI/Layout",
+          "Vitals"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify patient queue display in triage: Navigate to Triage; Check patient waiting list; Verify queue displays patient details; Check wait time calculations. Expected: Triage queue displays all waiting patients with accurate wait times and patient information",
+          "Verify calling patient from queue: Select patient from queue; Click Call button; Verify patient status updates; Check queue updates. Expected: Patient is called successfully and queue status updates appropriately",
+          "Verify vital signs recording: Call patient to triage; Open vital signs form; Proceed with next test cases and later,; Save vital signs. Expected: Vital signs are recorded and saved successfully to patient record",
+          "Verify Triage Form Layout: Open triage form; Verify Vitals section; Verify Chief Complaint section; Verify Assessment section. Expected: Triage form displays all sections with proper layout",
+          "Record Blood Pressure: Enter systolic value; Enter diastolic value; Verify format validation; Save vitals. Expected: Blood pressure recorded in format: systolic/diastolic (e.g., 120/80)",
+          "Record Temperature: Enter temperature value; Select unit (Celsius/Fahrenheit); Verify range validation; Save temperature. Expected: Temperature recorded with appropriate unit and validated for normal range",
+          "Record Pulse Rate: Enter pulse rate (bpm); Verify numeric validation; Check range validation (30-300 bpm); Save pulse rate. Expected: Pulse rate recorded and validated for appropriate range",
+          "Record Respiratory Rate: Enter respiratory rate; Verify numeric validation; Save respiratory rate. Expected: Respiratory rate recorded correctly (breaths per minute)",
+          "Record Weight: Enter weight value; Select unit (kg/lbs); Verify positive number validation; Save weight. Expected: Weight recorded with selected unit and validated",
+          "Record Height: Enter height value; Select unit (cm/inches); Verify validation; Save height. Expected: Height recorded with selected unit",
+          "Auto-calculate BMI: Enter weight; Enter height; Verify BMI auto-calculates; Check BMI formula: weight(kg)/height(m)2. Expected: BMI calculated automatically and displays with interpretation (underweight/normal/overweight/obese)",
+          "Oxygen Saturation (SpO2): Enter SpO2 percentage; Verify range validation (0-100%); Save SpO2; Check for alert if <90%. Expected: SpO2 recorded as percentage with alert for critically low values"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Triage?",
+      "What should I verify in Triage?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-consultation",
+    "title": "Consultation workflow coverage",
+    "category": "Consultation",
+    "triggers": [
+      "consultation",
+      "functional",
+      "data entry",
+      "ui/layout",
+      "patient history",
+      "examination"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Consultation.",
+    "steps": [
+      "Open or navigate to the Consultation workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Functional",
+          "Data Entry",
+          "UI/Layout",
+          "Patient History",
+          "Examination"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify consultation queue displays patients: Navigate to Consultation; Check \"Awaiting Consultation\" section; Verify patient count is accurate; Check priority breakdown (Emergency/Urgent/Not Urgent). Expected: Consultation queue shows all patients awaiting consultation with priority levels",
+          "Verify patient consultation workflow: Select patient from queue; Click Call; Open consultation form; Record clinical notes. Expected: Consultation is recorded and saved to patient medical record",
+          "Verify diagnosis entry and ICD-11 coding: Open consultation form; Enter diagnosis; Search for ICD-11 code; Add diagnosis to patient. Expected: Diagnosis with ICD-11 code is successfully added to patient record",
+          "Verify prescription order functionality: In consultation, navigate to prescriptions; Search for medication; Add medication with dosage and frequency; Save prescription. Expected: Prescription order is created and sent to pharmacy queue",
+          "Verify Consultation Form: Open consultation form; Navigate to UI/Layout section; Perform action: Verify Consultation Form; Verify data entry/selection. Expected: All sections visible",
+          "Record History of Present Illness: Open consultation form; Navigate to Patient History section; Perform action: Record History of Present Illness; Verify data entry/selection. Expected: HPI recorded",
+          "Past Medical History: Open consultation form; Navigate to Patient History section; Perform action: Past Medical History; Verify data entry/selection. Expected: PMH documented",
+          "Medication History: Open consultation form; Navigate to Patient History section; Perform action: Medication History; Verify data entry/selection. Expected: Current medications listed",
+          "Allergies Documentation: Open consultation form; Navigate to Patient History section; Perform action: Allergies Documentation; Verify data entry/selection. Expected: Allergies recorded with alerts",
+          "Family History: Open consultation form; Navigate to Patient History section; Perform action: Family History; Verify data entry/selection. Expected: Family history saved",
+          "Social History: Open consultation form; Navigate to Patient History section; Perform action: Social History; Verify data entry/selection. Expected: Social history documented",
+          "General Examination: Open consultation form; Navigate to Examination section; Perform action: General Examination; Verify data entry/selection. Expected: General exam findings recorded"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Consultation?",
+      "What should I verify in Consultation?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-patient-chart",
+    "title": "Patient Chart workflow coverage",
+    "category": "Patient Chart",
+    "triggers": [
+      "patient chart",
+      "navigation",
+      "overview",
+      "visit",
+      "encounters"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Patient Chart.",
+    "steps": [
+      "Open or navigate to the Patient Chart workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Navigation",
+          "Overview",
+          "Visit",
+          "Encounters"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Access Patient Chart from Search: Search and open patient chart; Navigate to Navigation section; Verify Access Patient Chart from Search; Check data accuracy and display. Expected: Access Patient Chart from Search functions correctly as per mockup design",
+          "Navigate Between Chart Tabs: Search and open patient chart; Navigate to Navigation section; Verify Navigate Between Chart Tabs; Check data accuracy and display. Expected: Navigate Between Chart Tabs functions correctly as per mockup design",
+          "Patient Demographics Display: Search and open patient chart; Navigate to Overview section; Verify Patient Demographics Display; Check data accuracy and display. Expected: Patient Demographics Display functions correctly as per mockup design",
+          "Active Medications Display: Search and open patient chart; Navigate to Overview section; Verify Active Medications Display; Check data accuracy and display. Expected: Active Medications Display functions correctly as per mockup design",
+          "Active Problems List: Search and open patient chart; Navigate to Overview section; Verify Active Problems List; Check data accuracy and display. Expected: Active Problems List functions correctly as per mockup design",
+          "Allergies Alert Display: Search and open patient chart; Navigate to Overview section; Verify Allergies Alert Display; Check data accuracy and display. Expected: Allergies Alert Display functions correctly as per mockup design",
+          "Start New Visit: Search and open patient chart; Navigate to Visit section; Verify Start New Visit; Check data accuracy and display. Expected: Start New Visit functions correctly as per mockup design",
+          "View Active Visit Details: Search and open patient chart; Navigate to Visit section; Verify View Active Visit Details; Check data accuracy and display. Expected: View Active Visit Details functions correctly as per mockup design",
+          "End Visit: Search and open patient chart; Navigate to Visit section; Verify End Visit; Check data accuracy and display. Expected: End Visit functions correctly as per mockup design",
+          "Visit History: Search and open patient chart; Navigate to Visit section; Verify Visit History; Check data accuracy and display. Expected: Visit History functions correctly as per mockup design",
+          "Click Visit - Navigation Issue: Search and open patient chart; Navigate to Visit section; Verify Click Visit - Navigation Issue; Check data accuracy and display. Expected: Click Visit - Navigation Issue functions correctly as per mockup design",
+          "View All Encounters: Search and open patient chart; Navigate to Encounters section; Verify View All Encounters; Check data accuracy and display. Expected: View All Encounters functions correctly as per mockup design"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Patient Chart?",
+      "What should I verify in Patient Chart?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-laboratory",
+    "title": "Laboratory workflow coverage",
+    "category": "Laboratory",
+    "triggers": [
+      "laboratory",
+      "ui/layout",
+      "order entry",
+      "sample collection",
+      "test processing"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Laboratory.",
+    "steps": [
+      "Open or navigate to the Laboratory workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "UI/Layout",
+          "Order Entry",
+          "Sample Collection",
+          "Test Processing"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify Lab Module Layout: Navigate to lab module; Access UI/Layout section; Perform Verify Lab Module Layout; Verify functionality. Expected: Verify Lab Module Layout works as expected with proper validation",
+          "Create New Lab Order: Navigate to lab module; Access Order Entry section; Perform Create New Lab Order; Verify functionality. Expected: Create New Lab Order works as expected with proper validation",
+          "Multiple Test Orders: Navigate to lab module; Access Order Entry section; Perform Multiple Test Orders; Verify functionality. Expected: Multiple Test Orders works as expected with proper validation",
+          "Lab Panel Orders: Navigate to lab module; Access Order Entry section; Perform Lab Panel Orders; Verify functionality. Expected: Lab Panel Orders works as expected with proper validation",
+          "Stat/Urgent Orders: Navigate to lab module; Access Order Entry section; Perform Stat/Urgent Orders; Verify functionality. Expected: Stat/Urgent Orders works as expected with proper validation",
+          "Order Comments/Instructions: Navigate to lab module; Access Order Entry section; Perform Order Comments/Instructions; Verify functionality. Expected: Order Comments/Instructions works as expected with proper validation",
+          "Mark Sample Collected: Navigate to lab module; Access Sample Collection section; Perform Mark Sample Collected; Verify functionality. Expected: Mark Sample Collected works as expected with proper validation",
+          "Sample ID Generation: Navigate to lab module; Access Sample Collection section; Perform Sample ID Generation; Verify functionality. Expected: Sample ID Generation works as expected with proper validation",
+          "Print Sample Label: Navigate to lab module; Access Sample Collection section; Perform Print Sample Label; Verify functionality. Expected: Print Sample Label works as expected with proper validation",
+          "Accept Sample in Lab: Navigate to lab module; Access Test Processing section; Perform Accept Sample in Lab; Verify functionality. Expected: Accept Sample in Lab works as expected with proper validation",
+          "Reject Sample: Navigate to lab module; Access Test Processing section; Perform Reject Sample; Verify functionality. Expected: Reject Sample works as expected with proper validation",
+          "Assign to Technician: Navigate to lab module; Access Test Processing section; Perform Assign to Technician; Verify functionality. Expected: Assign to Technician works as expected with proper validation"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Laboratory?",
+      "What should I verify in Laboratory?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-pharmacy",
+    "title": "Pharmacy workflow coverage",
+    "category": "Pharmacy",
+    "triggers": [
+      "pharmacy",
+      "ui/layout",
+      "dispensing",
+      "order tab",
+      "medication list"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Pharmacy.",
+    "steps": [
+      "Open or navigate to the Pharmacy workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "UI/Layout",
+          "Dispensing",
+          "Order Tab",
+          "Medication List"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify Pharmacy Module Layout: Navigate to pharmacy module; Access UI/Layout section; Test Verify Pharmacy Module Layout; Verify expected behavior. Expected: Verify Pharmacy Module Layout functions correctly with proper stock management",
+          "View Pending Prescriptions: Navigate to pharmacy module; Access Dispensing section; Test View Pending Prescriptions; Verify expected behavior. Expected: View Pending Prescriptions functions correctly with proper stock management",
+          "Dispense Medication: Navigate to pharmacy module; Access Dispensing section; Test Dispense Medication; Verify expected behavior. Expected: Dispense Medication functions correctly with proper stock management",
+          "Partial Dispensing: Navigate to pharmacy module; Access Dispensing section; Test Partial Dispensing; Verify expected behavior. Expected: Partial Dispensing functions correctly with proper stock management",
+          "Multiple Medications Dispensing: Navigate to pharmacy module; Access Dispensing section; Test Multiple Medications Dispensing; Verify expected behavior. Expected: Multiple Medications Dispensing functions correctly with proper stock management",
+          "Verify Stock Before Dispensing: Navigate to pharmacy module; Access Dispensing section; Test Verify Stock Before Dispensing; Verify expected behavior. Expected: Verify Stock Before Dispensing functions correctly with proper stock management",
+          "Out of Stock Handling: Navigate to pharmacy module; Access Dispensing section; Test Out of Stock Handling; Verify expected behavior. Expected: Out of Stock Handling functions correctly with proper stock management",
+          "Dispensing Instructions to Patient: Navigate to pharmacy module; Access Dispensing section; Test Dispensing Instructions to Patient; Verify expected behavior. Expected: Dispensing Instructions to Patient functions correctly with proper stock management",
+          "Print Medication Label: Navigate to pharmacy module; Access Dispensing section; Test Print Medication Label; Verify expected behavior. Expected: Print Medication Label functions correctly with proper stock management",
+          "View Orders Tab in Pharmacy: Navigate to pharmacy module; Access Order Tab section; Test View Orders Tab in Pharmacy; Verify expected behavior. Expected: View Orders Tab in Pharmacy functions correctly with proper stock management",
+          "Active Medications Tab: Navigate to pharmacy module; Access Medication List section; Test Active Medications Tab; Verify expected behavior. Expected: Active Medications Tab functions correctly with proper stock management",
+          "Past Medications Tab: Navigate to pharmacy module; Access Medication List section; Test Past Medications Tab; Verify expected behavior. Expected: Past Medications Tab functions correctly with proper stock management"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Pharmacy?",
+      "What should I verify in Pharmacy?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-admissions",
+    "title": "Admissions workflow coverage",
+    "category": "Admissions",
+    "triggers": [
+      "admissions",
+      "ui/layout",
+      "admit patient",
+      "bed management",
+      "ward management"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Admissions.",
+    "steps": [
+      "Open or navigate to the Admissions workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "UI/Layout",
+          "Admit Patient",
+          "Bed Management",
+          "Ward Management"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify Admissions Module: Access admissions module; Navigate to UI/Layout; Test Verify Admissions Module; Verify functionality. Expected: Verify Admissions Module works correctly with bed management integration",
+          "Admit from Patient Chart: Access admissions module; Navigate to Admit Patient; Test Admit from Patient Chart; Verify functionality. Expected: Admit from Patient Chart works correctly with bed management integration",
+          "Admit from Emergency: Access admissions module; Navigate to Admit Patient; Test Admit from Emergency; Verify functionality. Expected: Admit from Emergency works correctly with bed management integration",
+          "Admission Form Completion: Access admissions module; Navigate to Admit Patient; Test Admission Form Completion; Verify functionality. Expected: Admission Form Completion works correctly with bed management integration",
+          "Admission Diagnosis: Access admissions module; Navigate to Admit Patient; Test Admission Diagnosis; Verify functionality. Expected: Admission Diagnosis works correctly with bed management integration",
+          "Missing Admit Function in Chart: Access admissions module; Navigate to Admit Patient; Test Missing Admit Function in Chart; Verify functionality. Expected: Missing Admit Function in Chart works correctly with bed management integration",
+          "View Available Beds: Access admissions module; Navigate to Bed Management; Test View Available Beds; Verify functionality. Expected: View Available Beds works correctly with bed management integration",
+          "Bed Allocation: Access admissions module; Navigate to Bed Management; Test Bed Allocation; Verify functionality. Expected: Bed Allocation works correctly with bed management integration",
+          "Ward/Room Selection: Access admissions module; Navigate to Bed Management; Test Ward/Room Selection; Verify functionality. Expected: Ward/Room Selection works correctly with bed management integration",
+          "Bed Transfer: Access admissions module; Navigate to Bed Management; Test Bed Transfer; Verify functionality. Expected: Bed Transfer works correctly with bed management integration",
+          "Bed Occupancy Status: Access admissions module; Navigate to Bed Management; Test Bed Occupancy Status; Verify functionality. Expected: Bed Occupancy Status works correctly with bed management integration",
+          "View Ward Census: Access admissions module; Navigate to Ward Management; Test View Ward Census; Verify functionality. Expected: View Ward Census works correctly with bed management integration"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Admissions?",
+      "What should I verify in Admissions?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-mch",
+    "title": "MCH workflow coverage",
+    "category": "MCH",
+    "triggers": [
+      "mch",
+      "triage",
+      "anc"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for MCH.",
+    "steps": [
+      "Open or navigate to the MCH workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Triage",
+          "ANC"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "MCH Triage Form Layout: Navigate to MCH module; Access Triage section; Test MCH Triage Form Layout; Verify MCH-specific functionality. Expected: MCH Triage Form Layout works with MCH-specific validations and displays",
+          "Vitals & Anthropometrics Tab: Navigate to MCH module; Access Triage section; Test Vitals & Anthropometrics Tab; Verify MCH-specific functionality. Expected: Vitals & Anthropometrics Tab works with MCH-specific validations and displays",
+          "Program Enrolment Tab: Navigate to MCH module; Access Triage section; Test Program Enrolment Tab; Verify MCH-specific functionality. Expected: Program Enrolment Tab works with MCH-specific validations and displays",
+          "MCH-Specific Left Nav: Navigate to MCH module; Access Triage section; Test MCH-Specific Left Nav; Verify MCH-specific functionality. Expected: MCH-Specific Left Nav works with MCH-specific validations and displays",
+          "Child Weight Recording: Navigate to MCH module; Access Triage section; Test Child Weight Recording; Verify MCH-specific functionality. Expected: Child Weight Recording works with MCH-specific validations and displays",
+          "Child Height Recording: Navigate to MCH module; Access Triage section; Test Child Height Recording; Verify MCH-specific functionality. Expected: Child Height Recording works with MCH-specific validations and displays",
+          "MUAC Measurement: Navigate to MCH module; Access Triage section; Test MUAC Measurement; Verify MCH-specific functionality. Expected: MUAC Measurement works with MCH-specific validations and displays",
+          "Head Circumference: Navigate to MCH module; Access Triage section; Test Head Circumference; Verify MCH-specific functionality. Expected: Head Circumference works with MCH-specific validations and displays",
+          "ANC Registration: Navigate to MCH module; Access ANC section; Test ANC Registration; Verify MCH-specific functionality. Expected: ANC Registration works with MCH-specific validations and displays",
+          "ANC Visit Documentation: Navigate to MCH module; Access ANC section; Test ANC Visit Documentation; Verify MCH-specific functionality. Expected: ANC Visit Documentation works with MCH-specific validations and displays",
+          "Gestational Age Calculation: Navigate to MCH module; Access ANC section; Test Gestational Age Calculation; Verify MCH-specific functionality. Expected: Gestational Age Calculation works with MCH-specific validations and displays",
+          "ANC Profile: Navigate to MCH module; Access ANC section; Test ANC Profile; Verify MCH-specific functionality. Expected: ANC Profile works with MCH-specific validations and displays"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use MCH?",
+      "What should I verify in MCH?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-imaging",
+    "title": "Imaging workflow coverage",
+    "category": "Imaging",
+    "triggers": [
+      "imaging",
+      "orders",
+      "processing",
+      "results",
+      "viewing"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Imaging.",
+    "steps": [
+      "Open or navigate to the Imaging workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Orders",
+          "Processing",
+          "Results",
+          "Viewing"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Create Imaging Order: Navigate to imaging; Access Orders; Test Create Imaging Order; Verify functionality. Expected: Create Imaging Order works with proper order workflow",
+          "X-Ray Order: Navigate to imaging; Access Orders; Test X-Ray Order; Verify functionality. Expected: X-Ray Order works with proper order workflow",
+          "Ultrasound Order: Navigate to imaging; Access Orders; Test Ultrasound Order; Verify functionality. Expected: Ultrasound Order works with proper order workflow",
+          "CT Scan Order: Navigate to imaging; Access Orders; Test CT Scan Order; Verify functionality. Expected: CT Scan Order works with proper order workflow",
+          "MRI Order: Navigate to imaging; Access Orders; Test MRI Order; Verify functionality. Expected: MRI Order works with proper order workflow",
+          "Order Instructions: Navigate to imaging; Access Orders; Test Order Instructions; Verify functionality. Expected: Order Instructions works with proper order workflow",
+          "Mark Study Completed: Navigate to imaging; Access Processing; Test Mark Study Completed; Verify functionality. Expected: Mark Study Completed works with proper order workflow",
+          "Upload Images: Navigate to imaging; Access Results; Test Upload Images; Verify functionality. Expected: Upload Images works with proper order workflow",
+          "Radiologist Report: Navigate to imaging; Access Results; Test Radiologist Report; Verify functionality. Expected: Radiologist Report works with proper order workflow",
+          "Report Approval: Navigate to imaging; Access Results; Test Report Approval; Verify functionality. Expected: Report Approval works with proper order workflow",
+          "View Images in Chart: Navigate to imaging; Access Viewing; Test View Images in Chart; Verify functionality. Expected: View Images in Chart works with proper order workflow",
+          "PACS Integration: Navigate to imaging; Access Viewing; Test PACS Integration; Verify functionality. Expected: PACS Integration works with proper order workflow"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Imaging?",
+      "What should I verify in Imaging?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-procedures",
+    "title": "Procedures workflow coverage",
+    "category": "Procedures",
+    "triggers": [
+      "procedures",
+      "orders",
+      "scheduling",
+      "documentation",
+      "consent",
+      "billing",
+      "history",
+      "reports"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Procedures.",
+    "steps": [
+      "Open or navigate to the Procedures workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Orders",
+          "Scheduling",
+          "Documentation",
+          "Consent",
+          "Billing",
+          "History",
+          "Reports"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Create Procedure Order: Access procedures; Navigate to Orders; Test Create Procedure Order; Verify workflow. Expected: Create Procedure Order functions with proper documentation",
+          "Minor Procedure Order: Access procedures; Navigate to Orders; Test Minor Procedure Order; Verify workflow. Expected: Minor Procedure Order functions with proper documentation",
+          "Surgical Procedure Order: Access procedures; Navigate to Orders; Test Surgical Procedure Order; Verify workflow. Expected: Surgical Procedure Order functions with proper documentation",
+          "Schedule Procedure: Access procedures; Navigate to Scheduling; Test Schedule Procedure; Verify workflow. Expected: Schedule Procedure functions with proper documentation",
+          "Procedure Notes: Access procedures; Navigate to Documentation; Test Procedure Notes; Verify workflow. Expected: Procedure Notes functions with proper documentation",
+          "Procedure Outcome: Access procedures; Navigate to Documentation; Test Procedure Outcome; Verify workflow. Expected: Procedure Outcome functions with proper documentation",
+          "Procedure Consent Form: Access procedures; Navigate to Consent; Test Procedure Consent Form; Verify workflow. Expected: Procedure Consent Form functions with proper documentation",
+          "Procedure Billing: Access procedures; Navigate to Billing; Test Procedure Billing; Verify workflow. Expected: Procedure Billing functions with proper documentation",
+          "View Procedure History: Access procedures; Navigate to History; Test View Procedure History; Verify workflow. Expected: View Procedure History functions with proper documentation",
+          "Procedure Reports: Access procedures; Navigate to Reports; Test Procedure Reports; Verify workflow. Expected: Procedure Reports functions with proper documentation"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Procedures?",
+      "What should I verify in Procedures?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-billing",
+    "title": "Billing workflow coverage",
+    "category": "Billing",
+    "triggers": [
+      "billing",
+      "ui/layout",
+      "invoice",
+      "payment",
+      "reports",
+      "insurance"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Billing.",
+    "steps": [
+      "Open or navigate to the Billing workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "UI/Layout",
+          "Invoice",
+          "Payment",
+          "Reports",
+          "Insurance"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Verify Billing Module: Navigate to billing; Access UI/Layout; Test Verify Billing Module; Verify calculations. Expected: Verify Billing Module works with accurate calculations",
+          "Billing Placeholder Issue: Navigate to billing; Access UI/Layout; Test Billing Placeholder Issue; Verify calculations. Expected: Billing Placeholder Issue works with accurate calculations",
+          "Generate Invoice: Navigate to billing; Access Invoice; Test Generate Invoice; Verify calculations. Expected: Generate Invoice works with accurate calculations",
+          "Invoice Items: Navigate to billing; Access Invoice; Test Invoice Items; Verify calculations. Expected: Invoice Items works with accurate calculations",
+          "Record Payment: Navigate to billing; Access Payment; Test Record Payment; Verify calculations. Expected: Record Payment works with accurate calculations",
+          "Payment Methods: Navigate to billing; Access Payment; Test Payment Methods; Verify calculations. Expected: Payment Methods works with accurate calculations",
+          "Partial Payment: Navigate to billing; Access Payment; Test Partial Payment; Verify calculations. Expected: Partial Payment works with accurate calculations",
+          "Daily Collection Report: Navigate to billing; Access Reports; Test Daily Collection Report; Verify calculations. Expected: Daily Collection Report works with accurate calculations",
+          "Outstanding Bills Report: Navigate to billing; Access Reports; Test Outstanding Bills Report; Verify calculations. Expected: Outstanding Bills Report works with accurate calculations",
+          "Insurance Claims: Navigate to billing; Access Insurance; Test Insurance Claims; Verify calculations. Expected: Insurance Claims works with accurate calculations"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Billing?",
+      "What should I verify in Billing?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-reports",
+    "title": "Reports workflow coverage",
+    "category": "Reports",
+    "triggers": [
+      "reports",
+      "access",
+      "patient reports",
+      "clinical reports",
+      "pharmacy reports",
+      "lab reports",
+      "filters",
+      "export",
+      "performance"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for Reports.",
+    "steps": [
+      "Open or navigate to the Reports workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "Access",
+          "Patient Reports",
+          "Clinical Reports",
+          "Pharmacy Reports",
+          "Lab Reports",
+          "Filters",
+          "Export",
+          "Performance"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Access Reports Module: Navigate to reports; Select Access Reports Module; Apply filters; Generate report. Expected: Access Reports Module generates accurate data with proper filters",
+          "Patient Register Report: Navigate to reports; Select Patient Register Report; Apply filters; Generate report. Expected: Patient Register Report generates accurate data with proper filters",
+          "Diagnosis Report: Navigate to reports; Select Diagnosis Report; Apply filters; Generate report. Expected: Diagnosis Report generates accurate data with proper filters",
+          "Service Statistics: Navigate to reports; Select Service Statistics; Apply filters; Generate report. Expected: Service Statistics generates accurate data with proper filters",
+          "Drug Consumption Report: Navigate to reports; Select Drug Consumption Report; Apply filters; Generate report. Expected: Drug Consumption Report generates accurate data with proper filters",
+          "Lab Test Statistics: Navigate to reports; Select Lab Test Statistics; Apply filters; Generate report. Expected: Lab Test Statistics generates accurate data with proper filters",
+          "Report Date Filters: Navigate to reports; Select Report Date Filters; Apply filters; Generate report. Expected: Report Date Filters generates accurate data with proper filters",
+          "Export to Excel: Navigate to reports; Select Export to Excel; Apply filters; Generate report. Expected: Export to Excel generates accurate data with proper filters",
+          "Export to PDF: Navigate to reports; Select Export to PDF; Apply filters; Generate report. Expected: Export to PDF generates accurate data with proper filters",
+          "Report Generation Time: Navigate to reports; Select Report Generation Time; Apply filters; Generate report. Expected: Report Generation Time generates accurate data with proper filters"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use Reports?",
+      "What should I verify in Reports?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-ehr-reports",
+    "title": "EHR Reports workflow coverage",
+    "category": "EHR Reports",
+    "triggers": [
+      "ehr reports",
+      "moh 705a",
+      "moh 705b",
+      "moh 705",
+      "moh 505 idsr",
+      "moh 717",
+      "moh 204a",
+      "moh 240",
+      "moh 706"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for EHR Reports.",
+    "steps": [
+      "Open or navigate to the EHR Reports workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "MOH 705A",
+          "MOH 705B",
+          "MOH 705",
+          "MOH 505 IDSR",
+          "MOH 717",
+          "MOH 204A",
+          "MOH 240",
+          "MOH 706"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Generate MOH 705A Report: Navigate to Reports > EHR Reports; Select \"MOH 705A Outpatient summary\"; Select date range; Click Generate/Request. Expected: MOH 705A report generates with correct outpatient visit statistics",
+          "MOH 705A Date Validation: Leave dates blank; Click Generate; Verify validation; Enter invalid range. Expected: Date validation works correctly",
+          "MOH 705A Data Accuracy: Generate MOH 705A; Compare with database; Verify accuracy. Expected: Report 100% accurate vs database",
+          "Generate MOH 705B Report: Navigate to MOH 705B; Select dates; Generate report. Expected: MOH 705B generates with morbidity data",
+          "Export MOH 705B: Generate report; Click Export; Download Excel. Expected: Report exports to Excel successfully",
+          "Monthly Summary: Navigate to MOH 705 Monthly; Select month; Generate. Expected: Monthly summary shows all services",
+          "IDSR Report: Generate IDSR report; Verify diseases; Check counts. Expected: IDSR shows all reportable diseases",
+          "Request MOH 717: Navigate to MOH 717; Enter dates; Click Request. Expected: Report queued successfully",
+          "MOH 717 Queue: Check queue; Verify status; Check completion. Expected: Report moves to Finished queue",
+          "Outpatient Register: Generate MOH 204A; Verify details; Check completeness. Expected: Complete outpatient register generated",
+          "Lab Register: Generate MOH 240; Verify tests; Check results. Expected: Lab register shows all tests",
+          "MOH 706 Report: Generate MOH 706; Verify sections. Expected: Report generates correctly"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use EHR Reports?",
+      "What should I verify in EHR Reports?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-hiv-reports",
+    "title": "HIV Reports workflow coverage",
+    "category": "HIV Reports",
+    "triggers": [
+      "hiv reports",
+      "cqi - adult",
+      "cqi - paeds",
+      "dar",
+      "ltfu",
+      "tb screening",
+      "art eligibility",
+      "second line",
+      "ctx",
+      "viral load",
+      "enhanced adherence"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for HIV Reports.",
+    "steps": [
+      "Open or navigate to the HIV Reports workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "CQI - Adult",
+          "CQI - Paeds",
+          "DAR",
+          "LTFU",
+          "TB Screening",
+          "ART Eligibility",
+          "Second Line",
+          "CTX",
+          "Viral Load",
+          "Enhanced Adherence"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": [
+          "Adult CQI Report: Navigate to CQI Adult; Select dates; Generate; Verify indicators. Expected: CQI shows quality indicators",
+          "Paediatric CQI: Generate CQI Paeds; Verify indicators. Expected: Paediatric CQI accurate",
+          "Daily Activity Register: Generate DAR; Select date; Verify visits. Expected: DAR shows daily activities",
+          "Lost to Follow-up: Generate LTFU report; Verify criteria; Check list. Expected: LTFU list accurate with dates",
+          "LTFU Tracing: Check LTFU report; Verify tracing; Check outcomes. Expected: Tracing status shown",
+          "Never Screened for TB: Generate TB screening; Verify list. Expected: Shows patients never screened",
+          "Eligible for ART: Generate eligibility report; Check criteria. Expected: ART-eligible list correct",
+          "Second Line ART: Generate report; Verify regimens. Expected: Second-line list accurate",
+          "NOT on CTX/Dapsone: Generate CTX report; Verify eligibility. Expected: Shows patients needing CTX",
+          "VL Eligibility: Generate VL report; Check eligibility. Expected: VL-eligible list correct",
+          "Unsuppressed VL: Generate unsuppressed; Verify VL >1000. Expected: Unsuppressed list accurate",
+          "Enhanced Adherence Register: Generate register; Verify sessions. Expected: Adherence register complete"
+        ]
+      }
+    ],
+    "suggestions": [
+      "How do I use HIV Reports?",
+      "What should I verify in HIV Reports?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-datafike-clinical-encounter",
+    "title": "DATAFIKE Clinical Encounter workflow coverage",
+    "category": "DATAFIKE Clinical Encounter",
+    "triggers": [
+      "datafike clinical encounter"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for DATAFIKE Clinical Encounter.",
+    "steps": [
+      "Open or navigate to the DATAFIKE Clinical Encounter workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "General workflow"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": []
+      }
+    ],
+    "suggestions": [
+      "How do I use DATAFIKE Clinical Encounter?",
+      "What should I verify in DATAFIKE Clinical Encounter?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-datafike-reports",
+    "title": "DATAFIKE Reports workflow coverage",
+    "category": "DATAFIKE Reports",
+    "triggers": [
+      "datafike reports"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for DATAFIKE Reports.",
+    "steps": [
+      "Open or navigate to the DATAFIKE Reports workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "General workflow"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": []
+      }
+    ],
+    "suggestions": [
+      "How do I use DATAFIKE Reports?",
+      "What should I verify in DATAFIKE Reports?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-datafike-laboratory",
+    "title": "DATAFIKE Laboratory workflow coverage",
+    "category": "DATAFIKE Laboratory",
+    "triggers": [
+      "datafike laboratory"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for DATAFIKE Laboratory.",
+    "steps": [
+      "Open or navigate to the DATAFIKE Laboratory workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "General workflow"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": []
+      }
+    ],
+    "suggestions": [
+      "How do I use DATAFIKE Laboratory?",
+      "What should I verify in DATAFIKE Laboratory?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  },
+  {
+    "id": "workbook-datafike-pharmacy",
+    "title": "DATAFIKE Pharmacy workflow coverage",
+    "category": "DATAFIKE Pharmacy",
+    "triggers": [
+      "datafike pharmacy"
+    ],
+    "answer": "This workflow knowledge was extracted from the TaifaCare complete test cases workbook for DATAFIKE Pharmacy.",
+    "steps": [
+      "Open or navigate to the DATAFIKE Pharmacy workflow.",
+      "Select the relevant sub-module or task.",
+      "Complete the required fields and actions.",
+      "Save, request, generate, or submit according to the workflow.",
+      "Confirm the expected result is visible in the system."
+    ],
+    "sections": [
+      {
+        "title": "Covered sub-modules",
+        "items": [
+          "General workflow"
+        ]
+      },
+      {
+        "title": "Representative test-case knowledge",
+        "items": []
+      }
+    ],
+    "suggestions": [
+      "How do I use DATAFIKE Pharmacy?",
+      "What should I verify in DATAFIKE Pharmacy?"
+    ],
+    "sources": [
+      "Knowledgebase "
+    ]
+  }
+]
